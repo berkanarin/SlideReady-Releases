@@ -4,6 +4,8 @@
 
 Free tools for desktop PowerPoint on Windows.
 
+Version 1.4.8 fixes component formatting changing during save and insertion, preserving layer matching and mixed text colors. Previously affected components should be saved again from their original designs.
+
 The icon library opens on the original SlideReady collection. Select MDI to browse 7,447 offline icons with English/Turkish keyword search and categories; insert SVG graphics without installing a font.
 
 Number Animation creates transparent, one-shot GIFs with Smooth Count or Rolling Digits, your font, colors and prefix/suffix text. No AI or separate software installation is required.
@@ -22,6 +24,8 @@ Close PowerPoint, open the installer, and select **Install**. Installation is pe
 
 <details>
 <summary>Türkçe</summary>
+
+1.4.8, bileşen kaydetme ve ekleme sırasında biçimlerin yanlış katmanlara uygulanmasını düzeltir; çok renkli metinleri korur. Önceden bozulmuş kaydedilen bileşenler özgün tasarımdan yeniden kaydedilmelidir.
 
 İkon kitaplığı varsayılan olarak SlideReady koleksiyonuyla açılır. MDI sekmesinde 7.447 çevrimdışı ikon, Türkçe/İngilizce kelime araması ve kategoriler bulunur. İkonlar font kurulumu gerekmeden SVG olarak eklenir.
 
